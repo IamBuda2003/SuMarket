@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Supermarket</string>
+    <string name="login_title">Iniciar sesión</string>
+    <string name="username_label">Nombre de usuario</string>
+    <string name="username_hint">Ingresa tu nombre de usuario</string>
+    <string name="password_label">Contraseña</string>
+    <string name="password_hint">Ingresa tu contraseña</string>
+    <string name="forgot_password">Recuperar contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="register_button">Regístrate aquí</string>
+    <string name="register_title">Registrarse</string>
+    <string name="correo_label">Correo Electronico</string>
+    <string name="correo_new">Tu direccion de correo electronico</string>
+    <string name="password_new">Crea una contraseña</string>
+    <string name="name_label">Nombre completo</string>
+    <string name="name_new">Tu nombre completo</string>
+    <string name="number_label">Numero de Celular</string>
+    <string name="number_new">+591</string>
+    <string name="register2_button">Registrarse</string>
+    <string name="username_new">Elige un nombre de usuario</string>
+    <string name="reset_register">Recuperar Contraseña</string>
+    <string name="text_reset">Ingresa tu nombre de usuario o\ncorreo electronico</string>
+    <string name="password_recover">Nombre de usuario o correo electronico</string>
+    <string name="send_button">Enviar</string>
+    <string name="recover_password">Restablecer Contraseña</string>
+    <string name="text_recover">Restablecer Contraseña</string>
+    <string name="text_labelRecover">Ingrese una nueva contraseña para tu cuenta</string>
+    <string name="password_reset">Nueva Contraseña</string>
+    <string name="password_reset_confirm">Confirma nueva contraseña</string>
+    <string name="reset_password_button">Restablecer contraseña</string>
+    <string name="confirm_phone">Confirma tu número de\n\tcelular\n</string>
+    <string name="text_confirm">Confirma tu numero de celular</string>
+    <string name="text_labelConfirmPhone">Confirma el numero de celular con el cual te\nregistraste</string>
+    <string name="password_confirmPhone">+591 7******2</string>
+    <string name="btn_confirmPhone">Confirmar</string>
+    <string name="userError">Error Usuario\n</string>
+    <string name="passError">Error Contraseña</string>
+    <string name="validationError">Error Validacion</string>
+    <string name="welcome">Bienvenido</string>
+    <string name="errorUserPass">Error de Usuario o Contraseña</string>
+    <string name="login">Login\n</string>
+    <string name="register">Registro</string>
+
+</resources>
